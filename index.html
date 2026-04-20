@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Miras Aspenov — Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="scanlines"></div>
+<div class="container">
+
+    <!-- HEADER -->
+    <header>
+        <div class="prompt-line">
+            <span class="prompt">visitor@portfolio:~$</span>
+            <span class="typed-name"> Miras Aspenov<span class="cursor">_</span></span>
+        </div>
+        <p class="title-tag">// Student Researcher · Information Systems</p>
+        <div class="status-bar">
+            <span class="dot green"></span> pipeline: active
+            <span class="sep">|</span>
+            <span class="dot green"></span> status: online
+            <span class="sep">|</span>
+            <span class="dot yellow"></span> branch: main
+        </div>
+    </header>
+
+    <!-- BIO SECTION -->
+    <section class="card" id="about">
+        <div class="card-header">
+            <span class="file-icon">[FILE]</span>
+            <span class="file-name">about.txt</span>
+        </div>
+        <div class="card-body">
+            <p class="comment">// WHO AM I</p>
+            <p class="bio-text">
+                I’m interested in Information Systems because I like how technology and data work together to solve real-life problems. It’s cool to learn how systems help businesses stay organized and make better decisions. I want to get better at this and maybe build useful systems in the future.
+            </p>
+        </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section class="card" id="skills">
+        <div class="card-header">
+            <span class="file-icon">[FILE]</span>
+            <span class="file-name">skills.json</span>
+        </div>
+        <div class="card-body">
+            <p class="comment">// TECHNICAL SKILLS — CURRENTLY LEARNING</p>
+            <div class="skills-list">
+                <div class="skill-row">
+                    <span class="skill-key">"skill_01"</span>
+                    <span class="colon">:</span>
+                    <span class="skill-val">"GitHub &amp; Version Control"</span>
+                    <span class="skill-level learning">learning</span>
+                </div>
+                <div class="skill-row">
+                    <span class="skill-key">"skill_02"</span>
+                    <span class="colon">:</span>
+                    <span class="skill-val">"HTML &amp; CSS"</span>
+                    <span class="skill-level progressing">progressing</span>
+                </div>
+                <div class="skill-row">
+                    <span class="skill-key">"skill_03"</span>
+                    <span class="colon">:</span>
+                    <span class="skill-val">"CI/CD Pipelines (GitHub Actions)"</span>
+                    <span class="skill-level learning">learning</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-line">
+            <span class="prompt">system@deploy:~$</span>
+            <span class="footer-msg"> build complete — no errors found</span>
+        </div>
+        <p class="deploy-stamp">Last Deployment: <span id="deploy-date"></span></p>
+        <p class="copyright">© Miras A. · Built with GitHub Actions</p>
+    </footer>
+
+</div>
+
+<script>
+    // Automatically fills in today's date on every deploy
+    const d = new Date();
+    const options = { year: 'numeric', month: 'long', day: 'numeric' };
+    document.getElementById('deploy-date').textContent = d.toLocaleDateString('en-US', options);
+</script>
+
+</body>
+</html>
